@@ -16,7 +16,7 @@ use App\Controllers\LivroController;
 $fullUri = $_SERVER['REQUEST_URI'];
 
 // Definir o path base da sua aplicação
-$basePath = '/sistema_books/booksistema/project-app/public';
+$basePath = '/sistema_books/booksistema/project-app/public/';
 
 // Remover o path base da URI
 $uri = $fullUri;
